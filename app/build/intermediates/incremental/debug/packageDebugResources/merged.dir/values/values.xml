@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="colorBackground">#F7F6F2</color>
+    <color name="colorError">#A12C7B</color>
+    <color name="colorOnBackground">#28251D</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorOnSurface">#28251D</color>
+    <color name="colorPrimary">#01696F</color>
+    <color name="colorPrimaryDark">#0C4E54</color>
+    <color name="colorPrimaryVariant">#1B474D</color>
+    <color name="colorSecondary">#437A22</color>
+    <color name="colorSecondaryVariant">#2E5617</color>
+    <color name="colorSurface">#F9F8F5</color>
+    <color name="colorTextMuted">#7A7974</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">StudyBuddy</string>
+    <string name="calendar_placeholder">Study Calendar will appear here.</string>
+    <string name="dashboard_placeholder">Your upcoming tasks will appear here.</string>
+    <string name="email_hint">Email</string>
+    <string name="login">Login</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_more">More</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_timetable">Timetable</string>
+    <string name="notes_placeholder">Notes will appear here.</string>
+    <string name="password_hint">Password</string>
+    <string name="pomodoro_placeholder">Pomodoro Timer -- 25:00</string>
+    <string name="pomodoro_timer">Pomodoro Timer</string>
+    <string name="profile">Profile</string>
+    <string name="profile_placeholder">Profile -- edit your info here.</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="start">Start</string>
+    <string name="study_calendar">Study Calendar</string>
+    <string name="tasks_placeholder">Task list will appear here. Person C will implement CRUD.</string>
+    <string name="timetable_placeholder">Weekly timetable will appear here.</string>
+    <string name="welcome_message">Hello, Student!</string>
+    <style name="Theme.StudyBuddy" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorSecondaryVariant">@color/colorSecondaryVariant</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+        <item name="colorError">@color/colorError</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>

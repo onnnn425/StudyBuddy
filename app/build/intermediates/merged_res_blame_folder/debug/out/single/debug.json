@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.studybuddy.app-merged_res-31:/layout_fragment_profile.xml.flat",
+        "source": "com.studybuddy.app-main-33:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.studybuddy.app-merged_res-31:/layout_fragment_pomodoro.xml.flat",
+        "source": "com.studybuddy.app-main-33:/layout/fragment_pomodoro.xml"
+    },
+    {
+        "merged": "com.studybuddy.app-merged_res-31:/layout_activity_login.xml.flat",
+        "source": "com.studybuddy.app-main-33:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.studybuddy.app-merged_res-31:/layout_fragment_timetable.xml.flat",
+        "source": "com.studybuddy.app-main-33:/layout/fragment_timetable.xml"
+    },
+    {
+        "merged": "com.studybuddy.app-merged_res-31:/layout_fragment_notes.xml.flat",
+        "source": "com.studybuddy.app-main-33:/layout/fragment_notes.xml"
+    },
+    {
+        "merged": "com.studybuddy.app-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "com.studybuddy.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.studybuddy.app-merged_res-31:/layout_fragment_dashboard.xml.flat",
+        "source": "com.studybuddy.app-main-33:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.studybuddy.app-merged_res-31:/layout_fragment_more.xml.flat",
+        "source": "com.studybuddy.app-main-33:/layout/fragment_more.xml"
+    },
+    {
+        "merged": "com.studybuddy.app-merged_res-31:/layout_fragment_calendar.xml.flat",
+        "source": "com.studybuddy.app-main-33:/layout/fragment_calendar.xml"
+    },
+    {
+        "merged": "com.studybuddy.app-merged_res-31:/layout_fragment_tasks.xml.flat",
+        "source": "com.studybuddy.app-main-33:/layout/fragment_tasks.xml"
+    },
+    {
+        "merged": "com.studybuddy.app-merged_res-31:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.studybuddy.app-main-33:/menu/bottom_nav_menu.xml"
+    }
+]
